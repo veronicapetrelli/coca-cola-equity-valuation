@@ -42,9 +42,11 @@ This is a **public version** of the workbook we submitted:
 
 The report is the submitted one, without the student numbers.
 
-## Team
+## My role
 
-Luca Bortolato, Luca Cortellese, Pietro Garassino, Elena Gobbo and Veronica Irma Petrelli.
+The project was developed by a team of five: Luca Bortolato, Luca Cortellese, Pietro Garassino, Elena Gobbo and me, Veronica Irma Petrelli.
+
+I worked across the whole project, from the forecasts and the Excel model to the valuation and the written report.
 
 ## Sources
 
